@@ -1,0 +1,28 @@
+name: sync-news
+on:
+  schedule: [{ cron: "*/15 * * * *" }]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Sync news.json from Discord
+        env:
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          GUILD_ID: "1131652571191320637"
+          ANNOUNCEMENTS_CHANNEL_ID: "1131717376686182480"
+          SHOWCASES_CHANNEL_ID: "1131673156340428850"
+          OUTPUT: "news.json"
+        run: python tools/news-sync/sync_news.py
+      - name: Commit changes
+        run: |
+          git config user.name "news-sync[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add news.json
+          git diff --cached --quiet || git commit -m "chore(news): refresh feed"
+          git push
