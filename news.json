@@ -1,5 +1,196 @@
 {
-  "updated": null,
-  "announcements": [],
-  "showcases": []
+  "updated": "2026-12-25T00:43:25Z",
+  "announcements": [
+    {
+      "id": "1585629664616128584",
+      "title": "Merry Christmas from the Consolation Team! 🎄",
+      "excerpt": "Now, we don’t have a christmas present for you, but there will be a consolation prize later ;) @everyone",
+      "date": "2026-12-24",
+      "image": "",
+      "url": "https://discord.com/channels/1131652571191320637/1131717376686182480/1585629664616128584",
+      "category": "Patch notes"
+    },
+    {
+      "id": "1577401701466374240",
+      "title": "Project: Consolation - Main Theme",
+      "excerpt": "produced by https://soundcloud.com/solltude",
+      "date": "2026-12-01",
+      "image": "https://i.ytimg.com/vi/PBzFpaIrnHE/hqdefault.jpg",
+      "url": "https://discord.com/channels/1131652571191320637/1131717376686182480/1577401701466374240",
+      "category": "Patch notes"
+    },
+    {
+      "id": "1561371014330581002",
+      "title": "I’ve been working on a dedicated launcher for Project: Consolation. It’s still a WIP, but here’s what’s included:",
+      "excerpt": "- Steam matchmaking & P2P launch support, with System Link as the non-Steam fallback. - Game-folder selection, required-file checks and multiplayer compatibility validation. - Installed client version/debug status and t…",
+      "date": "2026-10-18",
+      "image": "https://cdn.discordapp.com/attachments/1131717376686182480/1561371013919543326/image.png?ex=6b2e7012&is=6b2d1e92&hm=e8384c7b96c262b43c2aee4ad2b6097a64f4798ca6f97d6be21067ca0939dda4&",
+      "url": "https://discord.com/channels/1131652571191320637/1131717376686182480/1561371014330581002",
+      "category": "Patch notes"
+    },
+    {
+      "id": "1560757186043453450",
+      "title": "Voting!",
+      "excerpt": "Voting!",
+      "date": "2026-10-16",
+      "image": "https://cdn.discordapp.com/attachments/1131717376686182480/1560757185661636698/image.png?ex=6b2ed766&is=6b2d85e6&hm=25dba9564666c040e8ea1b3749b57b9d631b65e9b9ba22c57ee1be8d8a6b0223&",
+      "url": "https://discord.com/channels/1131652571191320637/1131717376686182480/1560757186043453450",
+      "category": "Patch notes"
+    },
+    {
+      "id": "1560660012248866906",
+      "title": "Fastfile Devlog",
+      "excerpt": "A WIP client for James Bond: Quantum of Solace for PC. - ProjectConsolation/Client",
+      "date": "2026-10-16",
+      "image": "https://opengraph.githubassets.com/044adcbef4f69e39e6a241475d9b1030fba2bfa8ac0e2e6d5e1f420165256ee0/ProjectConsolation/Client",
+      "url": "https://discord.com/channels/1131652571191320637/1131717376686182480/1560660012248866906",
+      "category": "Patch notes"
+    },
+    {
+      "id": "1560047944131026944",
+      "title": "How To Obtain And Install",
+      "excerpt": "A WIP client for James Bond: Quantum of Solace for PC. - ProjectConsolation/Client",
+      "date": "2026-10-14",
+      "image": "https://cdn.discordapp.com/attachments/1131717376686182480/1560047942948098108/image.png?ex=6b2ee5dd&is=6b2d945d&hm=297ba56120185424987f5880ec53dd6984e3a768763f30cdc9cc24c62cbda18c&",
+      "url": "https://discord.com/channels/1131652571191320637/1131717376686182480/1560047944131026944",
+      "category": "Patch notes"
+    },
+    {
+      "id": "1558547127246921728",
+      "title": "The menus are being improved!",
+      "excerpt": "The menus are being improved!",
+      "date": "2026-10-10",
+      "image": "https://cdn.discordapp.com/attachments/1131717376686182480/1558547126097551460/image.png?ex=6b2eb61f&is=6b2d649f&hm=c8f5b343cfc06500f02b005f9ef0d0eac8599ebb6a219c17be1e3f02bf743982&",
+      "url": "https://discord.com/channels/1131652571191320637/1131717376686182480/1558547127246921728",
+      "category": "Patch notes"
+    },
+    {
+      "id": "1558208290092089345",
+      "title": "@everyone i need to know who's interested in a playtest sometime soon. i don't have a date yet, but react to this with t",
+      "excerpt": "if you have experience testing already and can provide well informed crashes and what not, you will be prioritized. The test is to check for overall stability on base game, and on shipment from cod4 as a custom map test…",
+      "date": "2026-10-09",
+      "image": "",
+      "url": "https://discord.com/channels/1131652571191320637/1131717376686182480/1558208290092089345",
+      "category": "Patch notes"
+    },
+    {
+      "id": "1558174343396069417",
+      "title": "whats this?",
+      "excerpt": "whats this?",
+      "date": "2026-10-09",
+      "image": "https://cdn.discordapp.com/attachments/1131717376686182480/1558174343064850522/image.png?ex=6b2eac70&is=6b2d5af0&hm=deb2366e828eaf928a9baf0b6f7c62f7bc4daf48d421628c8597c17d8f2487f8&",
+      "url": "https://discord.com/channels/1131652571191320637/1131717376686182480/1558174343396069417",
+      "category": "Patch notes"
+    }
+  ],
+  "showcases": [
+    {
+      "id": "1561727239379357808",
+      "title": "Update",
+      "excerpt": "",
+      "date": "2026-10-19",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1561727239081558177/image.png?ex=6b2e6a55&is=6b2d18d5&hm=7ce117592fb4fd0133f3421391b85967b11414571e26e02b318a0a1ee2ed6393&",
+      "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1561727239379357808",
+      "author": "solitude"
+    },
+    {
+      "id": "1561423694268596279",
+      "title": "Update",
+      "excerpt": "",
+      "date": "2026-10-18",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1561423694201495592/image.png?ex=6b2ea122&is=6b2d4fa2&hm=503c7eecce46a1cdeb407450e2810f90e71f8cf5176b15584b2ea670637d0b2a&",
+      "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1561423694268596279",
+      "author": "solitude"
+    },
+    {
+      "id": "1561423617676411033",
+      "title": "new menu style :D",
+      "excerpt": "*can be disabled via ``ui_menuWineTint 0`` if you wish to*|",
+      "date": "2026-10-18",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1561423617542201404/image.png?ex=6b2ea110&is=6b2d4f90&hm=25a8ddba06e4740a588a2050f315c15a363c79016762b1b734a8f0a04086cd8e&",
+      "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1561423617676411033",
+      "author": "solitude"
+    },
+    {
+      "id": "1559329753184600084",
+      "title": "👁️ 🧊",
+      "excerpt": "👁️ 🧊",
+      "date": "2026-10-12",
+      "image": "",
+      "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1559329753184600084",
+      "author": "solitude"
+    },
+    {
+      "id": "1559329738391035995",
+      "title": "Update",
+      "excerpt": "",
+      "date": "2026-10-12",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1559329738047098920/image.png?ex=6b2eebfc&is=6b2d9a7c&hm=9672de6b2f686f68c9dbe65c1920d95e12c22a6f1b17d9f3b48b2c6eeac1ff13&",
+      "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1559329738391035995",
+      "author": "solitude"
+    },
+    {
+      "id": "1558895909910356020",
+      "title": "I've chosen to move the fov, and fps settings into \"gameplay\", this is to clean up the UI a little while still retaining",
+      "excerpt": "I've chosen to move the fov, and fps settings into \"gameplay\", this is to clean up the UI a little while still retaining usability, but also to allow the player to have these options easily available during active gamep…",
+      "date": "2026-10-11",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1558895909566160987/image.png?ex=6b2ea973&is=6b2d57f3&hm=706d8d67282d49d97b1494fea32c3f0c64b1908e9f9b4d2a6c7b38e75af74314&",
+      "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1558895909910356020",
+      "author": "solitude"
+    },
+    {
+      "id": "1558842646594715778",
+      "title": "the ambience is present in both console and pc builds, however its been completely unused.",
+      "excerpt": "However, today i restored this missing feature. Here's a before and after.",
+      "date": "2026-10-11",
+      "image": "",
+      "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1558842646594715778",
+      "author": "solitude"
+    },
+    {
+      "id": "1558803022610440242",
+      "title": "@everyone no need for gfwl anymore, also custom map!",
+      "excerpt": "@everyone no need for gfwl anymore, also custom map!",
+      "date": "2026-10-11",
+      "image": "",
+      "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1558803022610440242",
+      "author": "solitude"
+    },
+    {
+      "id": "1558795134227849306",
+      "title": "GFWL? who needs that",
+      "excerpt": "GFWL? who needs that",
+      "date": "2026-10-11",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1558795133825318974/image.png?ex=6b2ef458&is=6b2da2d8&hm=8800e3757b6a4133364712f6a950ab3a81e103b35dd373acce123e1326407221&",
+      "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1558795134227849306",
+      "author": "solitude"
+    },
+    {
+      "id": "1558260606556180480",
+      "title": "haha",
+      "excerpt": "haha",
+      "date": "2026-10-09",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1558260606211981484/image.png?ex=6b2efcc7&is=6b2dab47&hm=b154ecee7145d3cae1a476492e45419cc82b9866ccdd2f32ce4ce1a7e2b70d9f&",
+      "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1558260606556180480",
+      "author": "solitude"
+    },
+    {
+      "id": "1557802006083797054",
+      "title": "new & improved overhead font!",
+      "excerpt": "new & improved overhead font!",
+      "date": "2026-10-08",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1557802005928616017/image.png?ex=6b2ea32c&is=6b2d51ac&hm=86f5334148044105c0c9a5628846439e46d9dbaf0621a0364a8d0fdae796cd2a&",
+      "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1557802006083797054",
+      "author": "solitude"
+    },
+    {
+      "id": "1557730432089325619",
+      "title": "hell yeah",
+      "excerpt": "hell yeah",
+      "date": "2026-10-08",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1557730431607242794/image.png?ex=6b2f0944&is=6b2db7c4&hm=94ec4b635028f0bd3607f42469c6d1d8b784338c46e95364ef04b3a079fe0bd8&",
+      "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1557730432089325619",
+      "author": "solitude"
+    }
+  ]
 }
