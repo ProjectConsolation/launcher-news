@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T00:43:25Z",
+  "updated": "2026-12-25T07:03:26Z",
   "announcements": [
     {
       "id": "1585629664616128584",
@@ -24,7 +24,7 @@
       "title": "I’ve been working on a dedicated launcher for Project: Consolation. It’s still a WIP, but here’s what’s included:",
       "excerpt": "- Steam matchmaking & P2P launch support, with System Link as the non-Steam fallback. - Game-folder selection, required-file checks and multiplayer compatibility validation. - Installed client version/debug status and t…",
       "date": "2026-10-18",
-      "image": "https://cdn.discordapp.com/attachments/1131717376686182480/1561371013919543326/image.png?ex=6b2e7012&is=6b2d1e92&hm=e8384c7b96c262b43c2aee4ad2b6097a64f4798ca6f97d6be21067ca0939dda4&",
+      "image": "https://cdn.discordapp.com/attachments/1131717376686182480/1561371013919543326/image.png?ex=6b2f18d2&is=6b2dc752&hm=3605a40a96fde152ee2986e434b55430c0a24fbebfefb32f41644e2992e15b56&",
       "url": "https://discord.com/channels/1131652571191320637/1131717376686182480/1561371014330581002",
       "category": "Patch notes"
     },
@@ -60,7 +60,7 @@
       "title": "The menus are being improved!",
       "excerpt": "The menus are being improved!",
       "date": "2026-10-10",
-      "image": "https://cdn.discordapp.com/attachments/1131717376686182480/1558547126097551460/image.png?ex=6b2eb61f&is=6b2d649f&hm=c8f5b343cfc06500f02b005f9ef0d0eac8599ebb6a219c17be1e3f02bf743982&",
+      "image": "https://cdn.discordapp.com/attachments/1131717376686182480/1558547126097551460/image.png?ex=6b2f5edf&is=6b2e0d5f&hm=e557c71cec165fa0a36fa194f9c6dcb2bd8ce9e883566c7c04c943fcf8707afd&",
       "url": "https://discord.com/channels/1131652571191320637/1131717376686182480/1558547127246921728",
       "category": "Patch notes"
     },
@@ -78,7 +78,7 @@
       "title": "whats this?",
       "excerpt": "whats this?",
       "date": "2026-10-09",
-      "image": "https://cdn.discordapp.com/attachments/1131717376686182480/1558174343064850522/image.png?ex=6b2eac70&is=6b2d5af0&hm=deb2366e828eaf928a9baf0b6f7c62f7bc4daf48d421628c8597c17d8f2487f8&",
+      "image": "https://cdn.discordapp.com/attachments/1131717376686182480/1558174343064850522/image.png?ex=6b2f5530&is=6b2e03b0&hm=28a08a5f79286b0c1dde60ed50c7400fb06b88e80bba3a6c12d4182877f06d24&",
       "url": "https://discord.com/channels/1131652571191320637/1131717376686182480/1558174343396069417",
       "category": "Patch notes"
     }
@@ -89,7 +89,7 @@
       "title": "Update",
       "excerpt": "",
       "date": "2026-10-19",
-      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1561727239081558177/image.png?ex=6b2e6a55&is=6b2d18d5&hm=7ce117592fb4fd0133f3421391b85967b11414571e26e02b318a0a1ee2ed6393&",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1561727239081558177/image.png?ex=6b2f1315&is=6b2dc195&hm=e978c9c286dcccc39d5c58835903905b94df43e67ea1960833906ede9e6f4b69&",
       "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1561727239379357808",
       "author": "solitude"
     },
@@ -98,7 +98,7 @@
       "title": "Update",
       "excerpt": "",
       "date": "2026-10-18",
-      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1561423694201495592/image.png?ex=6b2ea122&is=6b2d4fa2&hm=503c7eecce46a1cdeb407450e2810f90e71f8cf5176b15584b2ea670637d0b2a&",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1561423694201495592/image.png?ex=6b2f49e2&is=6b2df862&hm=76b9c13ec11d4ecca6def3f92fc4775b1ec29a5647e88d8e748f20a08dab2fa6&",
       "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1561423694268596279",
       "author": "solitude"
     },
@@ -107,7 +107,7 @@
       "title": "new menu style :D",
       "excerpt": "*can be disabled via ``ui_menuWineTint 0`` if you wish to*|",
       "date": "2026-10-18",
-      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1561423617542201404/image.png?ex=6b2ea110&is=6b2d4f90&hm=25a8ddba06e4740a588a2050f315c15a363c79016762b1b734a8f0a04086cd8e&",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1561423617542201404/image.png?ex=6b2f49d0&is=6b2df850&hm=774484ca04ef48fc7d946d597beb8379b6a0c684ec739e8ec0300091f2a4cb61&",
       "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1561423617676411033",
       "author": "solitude"
     },
@@ -134,7 +134,7 @@
       "title": "I've chosen to move the fov, and fps settings into \"gameplay\", this is to clean up the UI a little while still retaining",
       "excerpt": "I've chosen to move the fov, and fps settings into \"gameplay\", this is to clean up the UI a little while still retaining usability, but also to allow the player to have these options easily available during active gamep…",
       "date": "2026-10-11",
-      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1558895909566160987/image.png?ex=6b2ea973&is=6b2d57f3&hm=706d8d67282d49d97b1494fea32c3f0c64b1908e9f9b4d2a6c7b38e75af74314&",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1558895909566160987/image.png?ex=6b2f5233&is=6b2e00b3&hm=041d474aa5d9a803ea4d3160f87a0ca891da194d1d857c7f33921b09a3934807&",
       "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1558895909910356020",
       "author": "solitude"
     },
@@ -179,7 +179,7 @@
       "title": "new & improved overhead font!",
       "excerpt": "new & improved overhead font!",
       "date": "2026-10-08",
-      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1557802005928616017/image.png?ex=6b2ea32c&is=6b2d51ac&hm=86f5334148044105c0c9a5628846439e46d9dbaf0621a0364a8d0fdae796cd2a&",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1557802005928616017/image.png?ex=6b2f4bec&is=6b2dfa6c&hm=727f1929d7a5d6aab6adab4ab1c788558c1c611a6de8445cd584b850348bc791&",
       "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1557802006083797054",
       "author": "solitude"
     },
