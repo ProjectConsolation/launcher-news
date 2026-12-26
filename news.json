@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T13:37:05Z",
+  "updated": "2026-12-26T18:25:33Z",
   "announcements": [
     {
       "id": "1586024122209665158",
@@ -98,7 +98,7 @@
       "title": "Update",
       "excerpt": "",
       "date": "2026-10-18",
-      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1561423694201495592/image.png?ex=6b309b62&is=6b2f49e2&hm=932441f17f6dabfba55d4ab4889a3b0ac56f6ca81d548089519507d738dd45d8&",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1561423694201495592/image.png?ex=6b314422&is=6b2ff2a2&hm=780aeda8cd81ca035d31a3de72085abff28bf02ebe2c34caded8fa299f8b0c48&",
       "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1561423694268596279",
       "author": "solitude"
     },
@@ -107,7 +107,7 @@
       "title": "new menu style :D",
       "excerpt": "*can be disabled via ``ui_menuWineTint 0`` if you wish to*|",
       "date": "2026-10-18",
-      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1561423617542201404/image.png?ex=6b309b50&is=6b2f49d0&hm=46f85decc6348c614af0be7a1e0988c22fb311a5547dee1d620c9a051f498e8e&",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1561423617542201404/image.png?ex=6b314410&is=6b2ff290&hm=7fb199a4317aaa11c9cb1fe1f21b6344e56022e3bd5facbf57a1ca8936df17bd&",
       "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1561423617676411033",
       "author": "solitude"
     },
@@ -134,7 +134,7 @@
       "title": "I've chosen to move the fov, and fps settings into \"gameplay\", this is to clean up the UI a little while still retaining",
       "excerpt": "I've chosen to move the fov, and fps settings into \"gameplay\", this is to clean up the UI a little while still retaining usability, but also to allow the player to have these options easily available during active gamep…",
       "date": "2026-10-11",
-      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1558895909566160987/image.png?ex=6b30a3b3&is=6b2f5233&hm=097fef7b2df5cc1aae24fcbae2a26a22472eb6b9153feb99f1834e695bc5709f&",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1558895909566160987/image.png?ex=6b314c73&is=6b2ffaf3&hm=e001a5f8dd4364896a842a319c3ccd4151ff827cad9737c77df65761bab02f9c&",
       "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1558895909910356020",
       "author": "solitude"
     },
@@ -179,7 +179,7 @@
       "title": "new & improved overhead font!",
       "excerpt": "new & improved overhead font!",
       "date": "2026-10-08",
-      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1557802005928616017/image.png?ex=6b309d6c&is=6b2f4bec&hm=d249b1236f91df84c8fe5f789720c6d868b38f6af09907076e04ab958b9c2301&",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1557802005928616017/image.png?ex=6b31462c&is=6b2ff4ac&hm=5de34e3a481aa5761f73ca9cdd79a76dd3adfa8e51f7430382d08c956a410035&",
       "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1557802006083797054",
       "author": "solitude"
     },
