@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-27T07:47:34Z",
+  "updated": "2026-12-27T15:03:42Z",
   "announcements": [
     {
       "id": "1586505869795922080",
       "title": "New launcher design coming soon!",
       "excerpt": "Also supports downloading the DLC directly, fixing your game install, and more, as well as a native Russian translation. Russian support for Consolation (QoS) itself, is not done, it’s still being planned.",
       "date": "2026-12-26",
-      "image": "https://cdn.discordapp.com/attachments/1131717376686182480/1586505869070311496/image.png?ex=6b318c3b&is=6b303abb&hm=cbabb0275eb27348892d448aa038c56b0beb6bb594c2f7bdf004b14a2955a980&",
+      "image": "https://cdn.discordapp.com/attachments/1131717376686182480/1586505869070311496/image.png?ex=6b3234fb&is=6b30e37b&hm=cabcf3fbeaa7894f191300ca84c4479c6742be939290558857d342b820efb345&",
       "url": "https://discord.com/channels/1131652571191320637/1131717376686182480/1586505869795922080",
       "category": "Patch notes"
     },
@@ -42,7 +42,7 @@
       "title": "I’ve been working on a dedicated launcher for Project: Consolation. It’s still a WIP, but here’s what’s included:",
       "excerpt": "- Steam matchmaking & P2P launch support, with System Link as the non-Steam fallback. - Game-folder selection, required-file checks and multiplayer compatibility validation. - Installed client version/debug status and t…",
       "date": "2026-10-18",
-      "image": "https://cdn.discordapp.com/attachments/1131717376686182480/1561371013919543326/image.png?ex=6b31bbd2&is=6b306a52&hm=03ab9e214c5e2e2c9006f5cb26daadabdbcd5ac2a825aab808c8df71a9cd72e3&",
+      "image": "https://cdn.discordapp.com/attachments/1131717376686182480/1561371013919543326/image.png?ex=6b326492&is=6b311312&hm=d9d4f1ed1ffd8da8e256b978c1ff12e7262db54bbfd150767c7cd3d8c2989502&",
       "url": "https://discord.com/channels/1131652571191320637/1131717376686182480/1561371014330581002",
       "category": "Patch notes"
     },
@@ -51,7 +51,7 @@
       "title": "Voting!",
       "excerpt": "Voting!",
       "date": "2026-10-16",
-      "image": "https://cdn.discordapp.com/attachments/1131717376686182480/1560757185661636698/image.png?ex=6b317a66&is=6b3028e6&hm=cf935ebb9c1382bfdcc766c59b4fb134ade565ec4a9d12c71f696f20e164ac5e&",
+      "image": "https://cdn.discordapp.com/attachments/1131717376686182480/1560757185661636698/image.png?ex=6b322326&is=6b30d1a6&hm=10362662b1153e2e198621d9b95cad990083e459422cd2ed35ccd7def89d696c&",
       "url": "https://discord.com/channels/1131652571191320637/1131717376686182480/1560757186043453450",
       "category": "Patch notes"
     },
@@ -69,7 +69,7 @@
       "title": "How To Obtain And Install",
       "excerpt": "A WIP client for James Bond: Quantum of Solace for PC. - ProjectConsolation/Client",
       "date": "2026-10-14",
-      "image": "https://cdn.discordapp.com/attachments/1131717376686182480/1560047942948098108/image.png?ex=6b3188dd&is=6b30375d&hm=4f9f680b2b4aa2a213425256d0e73955807e6c90954d6ecc67ac6481de65928a&",
+      "image": "https://cdn.discordapp.com/attachments/1131717376686182480/1560047942948098108/image.png?ex=6b32319d&is=6b30e01d&hm=4ddce8d2f35009e0481c15158e2bcd2094683cf8562a3cf942d9ad6796381a91&",
       "url": "https://discord.com/channels/1131652571191320637/1131717376686182480/1560047944131026944",
       "category": "Patch notes"
     },
@@ -89,7 +89,7 @@
       "title": "Update",
       "excerpt": "",
       "date": "2026-10-19",
-      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1561727239081558177/image.png?ex=6b31b615&is=6b306495&hm=018da902727a93a7f56271cff584c9a8dcd579763035aa80ab765b16ec9ce138&",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1561727239081558177/image.png?ex=6b325ed5&is=6b310d55&hm=36294671d9f11a4afdb4fd87d04f094537d6e5f66ebdb9f492e0fff5a247ea69&",
       "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1561727239379357808",
       "author": "solitude"
     },
@@ -125,7 +125,7 @@
       "title": "Update",
       "excerpt": "",
       "date": "2026-10-12",
-      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1559329738047098920/image.png?ex=6b318efc&is=6b303d7c&hm=3b0e86b0e292e46951831f38eced11d143ca67f929037d9307962bc87da2ce20&",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1559329738047098920/image.png?ex=6b3237bc&is=6b30e63c&hm=d039b5e071590ff667d26b4864b590f25956a6db3c3f17a2b2fea2e936516e48&",
       "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1559329738391035995",
       "author": "solitude"
     },
@@ -161,7 +161,7 @@
       "title": "GFWL? who needs that",
       "excerpt": "GFWL? who needs that",
       "date": "2026-10-11",
-      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1558795133825318974/image.png?ex=6b319758&is=6b3045d8&hm=42ee7589f96d6af0ddb4200907d0363b0771bcaf3e5db1e38ef27970f47f8ee2&",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1558795133825318974/image.png?ex=6b324018&is=6b30ee98&hm=b9df1e5386953d3696199744bb51096fbdbbca8a2304f90bab2c82fac4e5a0cc&",
       "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1558795134227849306",
       "author": "solitude"
     },
@@ -170,7 +170,7 @@
       "title": "haha",
       "excerpt": "haha",
       "date": "2026-10-09",
-      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1558260606211981484/image.png?ex=6b319fc7&is=6b304e47&hm=13d31f843d2a7bba8f072212746f7e4e5a644d9f42a148c3a2decc9d8e43e8a2&",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1558260606211981484/image.png?ex=6b324887&is=6b30f707&hm=9f00963130122f10f4a5a14c2b31dd1c2993cdee64a3f17162f90fc209acff91&",
       "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1558260606556180480",
       "author": "solitude"
     },
@@ -188,7 +188,7 @@
       "title": "hell yeah",
       "excerpt": "hell yeah",
       "date": "2026-10-08",
-      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1557730431607242794/image.png?ex=6b31ac44&is=6b305ac4&hm=ac1eb379f2d65d1885b8749bf1db8ec431a5b7664e593ef1e4beca966b9f1513&",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1557730431607242794/image.png?ex=6b325504&is=6b310384&hm=f304cf82bce1357e73e7ee8175a16c1e1d3758b602ff4efc21351d09d6ef69b1&",
       "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1557730432089325619",
       "author": "solitude"
     }
