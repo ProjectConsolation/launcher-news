@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-27T19:45:42Z",
+  "updated": "2026-12-27T23:29:30Z",
   "announcements": [
     {
       "id": "1586505869795922080",
       "title": "New launcher design coming soon!",
       "excerpt": "Also supports downloading the DLC directly, fixing your game install, and more, as well as a native Russian translation. Russian support for Consolation (QoS) itself, is not done, it’s still being planned.",
       "date": "2026-12-26",
-      "image": "https://cdn.discordapp.com/attachments/1131717376686182480/1586505869070311496/image.png?ex=6b3234fb&is=6b30e37b&hm=cabcf3fbeaa7894f191300ca84c4479c6742be939290558857d342b820efb345&",
+      "image": "https://cdn.discordapp.com/attachments/1131717376686182480/1586505869070311496/image.png?ex=6b32ddbb&is=6b318c3b&hm=2d6978dec393e02ca2bf18bff1f39c696ec6dc2f6a7e5fc6d8455ba66121bec5&",
       "url": "https://discord.com/channels/1131652571191320637/1131717376686182480/1586505869795922080",
       "category": "Patch notes"
     },
@@ -51,7 +51,7 @@
       "title": "Voting!",
       "excerpt": "Voting!",
       "date": "2026-10-16",
-      "image": "https://cdn.discordapp.com/attachments/1131717376686182480/1560757185661636698/image.png?ex=6b322326&is=6b30d1a6&hm=10362662b1153e2e198621d9b95cad990083e459422cd2ed35ccd7def89d696c&",
+      "image": "https://cdn.discordapp.com/attachments/1131717376686182480/1560757185661636698/image.png?ex=6b32cbe6&is=6b317a66&hm=fa56533043e5b4534c4a046e75f3e8e5690d77800ac420854e27c22637a6daf0&",
       "url": "https://discord.com/channels/1131652571191320637/1131717376686182480/1560757186043453450",
       "category": "Patch notes"
     },
@@ -69,7 +69,7 @@
       "title": "How To Obtain And Install",
       "excerpt": "A WIP client for James Bond: Quantum of Solace for PC. - ProjectConsolation/Client",
       "date": "2026-10-14",
-      "image": "https://cdn.discordapp.com/attachments/1131717376686182480/1560047942948098108/image.png?ex=6b32319d&is=6b30e01d&hm=4ddce8d2f35009e0481c15158e2bcd2094683cf8562a3cf942d9ad6796381a91&",
+      "image": "https://cdn.discordapp.com/attachments/1131717376686182480/1560047942948098108/image.png?ex=6b32da5d&is=6b3188dd&hm=ca4698be788b4378d71a05ed7ff881df49c6781c14e9acf7a967fc84a3e9d485&",
       "url": "https://discord.com/channels/1131652571191320637/1131717376686182480/1560047944131026944",
       "category": "Patch notes"
     },
@@ -125,7 +125,7 @@
       "title": "Update",
       "excerpt": "",
       "date": "2026-10-12",
-      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1559329738047098920/image.png?ex=6b3237bc&is=6b30e63c&hm=d039b5e071590ff667d26b4864b590f25956a6db3c3f17a2b2fea2e936516e48&",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1559329738047098920/image.png?ex=6b32e07c&is=6b318efc&hm=92fa15692a5753c7e1fb0dc1b9b1e4e08ff3255b50ea4ab3da4c7abe49c6fa2a&",
       "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1559329738391035995",
       "author": "solitude"
     },
@@ -161,7 +161,7 @@
       "title": "GFWL? who needs that",
       "excerpt": "GFWL? who needs that",
       "date": "2026-10-11",
-      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1558795133825318974/image.png?ex=6b324018&is=6b30ee98&hm=b9df1e5386953d3696199744bb51096fbdbbca8a2304f90bab2c82fac4e5a0cc&",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1558795133825318974/image.png?ex=6b32e8d8&is=6b319758&hm=888e2624c7e5a3fccd0c050d7be33c3d5902ea4ee56016d724a0474e9654df31&",
       "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1558795134227849306",
       "author": "solitude"
     },
