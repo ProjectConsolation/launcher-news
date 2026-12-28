@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T23:29:30Z",
+  "updated": "2026-12-28T03:11:10Z",
   "announcements": [
     {
       "id": "1586505869795922080",
@@ -42,7 +42,7 @@
       "title": "I’ve been working on a dedicated launcher for Project: Consolation. It’s still a WIP, but here’s what’s included:",
       "excerpt": "- Steam matchmaking & P2P launch support, with System Link as the non-Steam fallback. - Game-folder selection, required-file checks and multiplayer compatibility validation. - Installed client version/debug status and t…",
       "date": "2026-10-18",
-      "image": "https://cdn.discordapp.com/attachments/1131717376686182480/1561371013919543326/image.png?ex=6b326492&is=6b311312&hm=d9d4f1ed1ffd8da8e256b978c1ff12e7262db54bbfd150767c7cd3d8c2989502&",
+      "image": "https://cdn.discordapp.com/attachments/1131717376686182480/1561371013919543326/image.png?ex=6b330d52&is=6b31bbd2&hm=3c34d39939bcf1ba3ca00245f095e5893030b95280da5259b86548b8073c63b1&",
       "url": "https://discord.com/channels/1131652571191320637/1131717376686182480/1561371014330581002",
       "category": "Patch notes"
     },
@@ -89,7 +89,7 @@
       "title": "Update",
       "excerpt": "",
       "date": "2026-10-19",
-      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1561727239081558177/image.png?ex=6b325ed5&is=6b310d55&hm=36294671d9f11a4afdb4fd87d04f094537d6e5f66ebdb9f492e0fff5a247ea69&",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1561727239081558177/image.png?ex=6b330795&is=6b31b615&hm=cefa6f0f8f42752926ab23fac64299708cc29167a0355751d2ed86a39206e421&",
       "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1561727239379357808",
       "author": "solitude"
     },
@@ -170,7 +170,7 @@
       "title": "haha",
       "excerpt": "haha",
       "date": "2026-10-09",
-      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1558260606211981484/image.png?ex=6b324887&is=6b30f707&hm=9f00963130122f10f4a5a14c2b31dd1c2993cdee64a3f17162f90fc209acff91&",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1558260606211981484/image.png?ex=6b32f147&is=6b319fc7&hm=a4b1d9985f8078ed9d3e833575480587e22ff556a65d9657f917ee67fec8aa5d&",
       "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1558260606556180480",
       "author": "solitude"
     },
@@ -188,7 +188,7 @@
       "title": "hell yeah",
       "excerpt": "hell yeah",
       "date": "2026-10-08",
-      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1557730431607242794/image.png?ex=6b325504&is=6b310384&hm=f304cf82bce1357e73e7ee8175a16c1e1d3758b602ff4efc21351d09d6ef69b1&",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1557730431607242794/image.png?ex=6b32fdc4&is=6b31ac44&hm=a870ee157645af30631469e7346336223e464d578b1042c68d51799b9ba564a2&",
       "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1557730432089325619",
       "author": "solitude"
     }
