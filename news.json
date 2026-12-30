@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T16:33:59Z",
+  "updated": "2026-12-30T22:29:58Z",
   "announcements": [
     {
       "id": "1587779559120445533",
@@ -51,7 +51,7 @@
       "title": "New launcher design coming soon!",
       "excerpt": "Also supports downloading the DLC directly, fixing your game install, and more, as well as a native Russian translation. Russian support for Consolation (QoS) itself, is not done, it’s still being planned.",
       "date": "2026-12-26",
-      "image": "https://cdn.discordapp.com/attachments/1131717376686182480/1586505869070311496/image.png?ex=6b36297b&is=6b34d7fb&hm=4e0c2348ad2b30122fa70ecc33c2131f0fd1030e196e9e64d30d1e423b3fe8da&",
+      "image": "https://cdn.discordapp.com/attachments/1131717376686182480/1586505869070311496/image.png?ex=6b36d23b&is=6b3580bb&hm=0b7c306fa9e34d2a3951ad3c805a276fdbf2b711b81f571dcb0051d3d15e3fac&",
       "url": "https://discord.com/channels/1131652571191320637/1131717376686182480/1586505869795922080",
       "category": "Patch notes"
     },
@@ -116,7 +116,7 @@
       "title": "Update",
       "excerpt": "",
       "date": "2026-10-18",
-      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1561423694201495592/image.png?ex=6b35e162&is=6b348fe2&hm=7b9c89439fcf304e64b5c06d96b3bcd4447adc621f519bae0ef41ce1e245d1b1&",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1561423694201495592/image.png?ex=6b368a22&is=6b3538a2&hm=7f223610572686aa4d57fcb3ce184cc3ec03eaf834e2a2ce2a42d5ba9cfc0cfd&",
       "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1561423694268596279",
       "author": "solitude"
     },
@@ -125,7 +125,7 @@
       "title": "new menu style :D",
       "excerpt": "*can be disabled via ``ui_menuWineTint 0`` if you wish to*|",
       "date": "2026-10-18",
-      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1561423617542201404/image.png?ex=6b35e150&is=6b348fd0&hm=4227ab6eac6e09deaf7384dd05581db1b2ab3d40607048eec768da3f82942434&",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1561423617542201404/image.png?ex=6b368a10&is=6b353890&hm=5eac095baf808070fb1f164d7c3dae08db0f8ea7fba6204ed963fb8712c035c8&",
       "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1561423617676411033",
       "author": "solitude"
     },
@@ -143,7 +143,7 @@
       "title": "Update",
       "excerpt": "",
       "date": "2026-10-12",
-      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1559329738047098920/image.png?ex=6b362c3c&is=6b34dabc&hm=3af17ccbbf3f7f4820d4b90713d02903abd815a466c8b18f8030a540eb9eb94c&",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1559329738047098920/image.png?ex=6b36d4fc&is=6b35837c&hm=80d6b0be9509fb2e9dead02865940115d81bf0cc009e92749065dbcc90865ea9&",
       "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1559329738391035995",
       "author": "solitude"
     },
@@ -152,7 +152,7 @@
       "title": "I've chosen to move the fov, and fps settings into \"gameplay\", this is to clean up the UI a little while still retaining",
       "excerpt": "I've chosen to move the fov, and fps settings into \"gameplay\", this is to clean up the UI a little while still retaining usability, but also to allow the player to have these options easily available during active gamep…",
       "date": "2026-10-11",
-      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1558895909566160987/image.png?ex=6b35e9b3&is=6b349833&hm=6dfdd8168692fca379bb04ccb46199f35bed62c9def603ac7ebb521f117ab434&",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1558895909566160987/image.png?ex=6b369273&is=6b3540f3&hm=67fa9ce963787fe371b1a2281d8fdf18812917b5ef04f053322f18b8faa50af9&",
       "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1558895909910356020",
       "author": "solitude"
     },
