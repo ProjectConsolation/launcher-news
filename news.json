@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-30T08:40:33Z",
+  "updated": "2026-12-30T16:33:59Z",
   "announcements": [
+    {
+      "id": "1587779559120445533",
+      "title": "(I am not stopping development all together, FYI. I just don’t have time to work on it for now, with life coming in the ",
+      "excerpt": "(I am not stopping development all together, FYI. I just don’t have time to work on it for now, with life coming in the way i have to prioritise that. Pull Requests are still very welcome on the github)",
+      "date": "2026-12-30",
+      "image": "",
+      "url": "https://discord.com/channels/1131652571191320637/1131717376686182480/1587779559120445533",
+      "category": "Patch notes"
+    },
     {
       "id": "1587714076396617810",
       "title": "Consolation will not be receiving updates for the time being, i’ll try to commit stuff when i get the time to later on, ",
@@ -42,7 +51,7 @@
       "title": "New launcher design coming soon!",
       "excerpt": "Also supports downloading the DLC directly, fixing your game install, and more, as well as a native Russian translation. Russian support for Consolation (QoS) itself, is not done, it’s still being planned.",
       "date": "2026-12-26",
-      "image": "https://cdn.discordapp.com/attachments/1131717376686182480/1586505869070311496/image.png?ex=6b3580bb&is=6b342f3b&hm=3fc7b775ba0a798d315417170a135b17eda5a9e45fe81f8058d713d7c9ed7dd1&",
+      "image": "https://cdn.discordapp.com/attachments/1131717376686182480/1586505869070311496/image.png?ex=6b36297b&is=6b34d7fb&hm=4e0c2348ad2b30122fa70ecc33c2131f0fd1030e196e9e64d30d1e423b3fe8da&",
       "url": "https://discord.com/channels/1131652571191320637/1131717376686182480/1586505869795922080",
       "category": "Patch notes"
     },
@@ -78,17 +87,8 @@
       "title": "I’ve been working on a dedicated launcher for Project: Consolation. It’s still a WIP, but here’s what’s included:",
       "excerpt": "- Steam matchmaking & P2P launch support, with System Link as the non-Steam fallback. - Game-folder selection, required-file checks and multiplayer compatibility validation. - Installed client version/debug status and t…",
       "date": "2026-10-18",
-      "image": "https://cdn.discordapp.com/attachments/1131717376686182480/1561371013919543326/image.png?ex=6b35b052&is=6b345ed2&hm=3c16cb9e89719ed92dc03c6693cf2c85d862003970d9f1f474155961b6e9f4dd&",
+      "image": "https://cdn.discordapp.com/attachments/1131717376686182480/1561371013919543326/image.png?ex=6b365912&is=6b350792&hm=d460a95019d652250b1c8616b3a897457638eabf304baecbd216caac5ba4c9ce&",
       "url": "https://discord.com/channels/1131652571191320637/1131717376686182480/1561371014330581002",
-      "category": "Patch notes"
-    },
-    {
-      "id": "1560757186043453450",
-      "title": "Voting!",
-      "excerpt": "Voting!",
-      "date": "2026-10-16",
-      "image": "https://cdn.discordapp.com/attachments/1131717376686182480/1560757185661636698/image.png?ex=6b356ee6&is=6b341d66&hm=bf73a25874af147b2ecf424c6bfad4b1ce20d2f4030977f0ddd7468896c4d35e&",
-      "url": "https://discord.com/channels/1131652571191320637/1131717376686182480/1560757186043453450",
       "category": "Patch notes"
     }
   ],
@@ -98,7 +98,7 @@
       "title": "+ console HUD",
       "excerpt": "+ console HUD",
       "date": "2026-12-28",
-      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1587128180282753238/image.png?ex=6b35ca0d&is=6b34788d&hm=92e887bfa5cd404aa6eba0af24d3b73e34cc04d99475d3be92df293efa8ce1a4&",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1587128180282753238/image.png?ex=6b3672cd&is=6b35214d&hm=72ee4fe056a68efbc16c686db08356824d6f4d7ed7e66e42646920f75593161e&",
       "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1587128180563513514",
       "author": "solitude"
     },
@@ -107,7 +107,7 @@
       "title": "Update",
       "excerpt": "",
       "date": "2026-10-19",
-      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1561727239081558177/image.png?ex=6b35aa95&is=6b345915&hm=3c89e24f45640899266e1735b5d7023b26166bc87fc7ed1bea289c199efa4814&",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1561727239081558177/image.png?ex=6b365355&is=6b3501d5&hm=5f2434161a8952f9c58f8cab194bb24dbc6d1db6c20d045e3942522678dad134&",
       "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1561727239379357808",
       "author": "solitude"
     },
@@ -143,7 +143,7 @@
       "title": "Update",
       "excerpt": "",
       "date": "2026-10-12",
-      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1559329738047098920/image.png?ex=6b35837c&is=6b3431fc&hm=9e2a000246c3ccde32ab56a8ed939d79b1138eb4f298de66864e394e0fdf4d9b&",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1559329738047098920/image.png?ex=6b362c3c&is=6b34dabc&hm=3af17ccbbf3f7f4820d4b90713d02903abd815a466c8b18f8030a540eb9eb94c&",
       "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1559329738391035995",
       "author": "solitude"
     },
@@ -179,7 +179,7 @@
       "title": "GFWL? who needs that",
       "excerpt": "GFWL? who needs that",
       "date": "2026-10-11",
-      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1558795133825318974/image.png?ex=6b358bd8&is=6b343a58&hm=524074b9adeb58054236f9f6009c7ba5980920258550437ad2a0c352b0670984&",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1558795133825318974/image.png?ex=6b363498&is=6b34e318&hm=19e8082d824ecc818f48c9a45fa943ab623a805d3ba73b7aa3666a847012f05a&",
       "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1558795134227849306",
       "author": "solitude"
     },
@@ -188,7 +188,7 @@
       "title": "haha",
       "excerpt": "haha",
       "date": "2026-10-09",
-      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1558260606211981484/image.png?ex=6b359447&is=6b3442c7&hm=2fc92cc8cb98951d2064ae05f65e157145f28c5cf01336b0151f95d3e9795578&",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1558260606211981484/image.png?ex=6b363d07&is=6b34eb87&hm=74f87128c67264a02b7037c6a411e5b44de0acf4f2a3ac2fe07ccacbb5b8ec9b&",
       "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1558260606556180480",
       "author": "solitude"
     }
