@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T22:29:58Z",
+  "updated": "2026-12-31T02:59:01Z",
   "announcements": [
     {
       "id": "1587779559120445533",
@@ -87,7 +87,7 @@
       "title": "I’ve been working on a dedicated launcher for Project: Consolation. It’s still a WIP, but here’s what’s included:",
       "excerpt": "- Steam matchmaking & P2P launch support, with System Link as the non-Steam fallback. - Game-folder selection, required-file checks and multiplayer compatibility validation. - Installed client version/debug status and t…",
       "date": "2026-10-18",
-      "image": "https://cdn.discordapp.com/attachments/1131717376686182480/1561371013919543326/image.png?ex=6b365912&is=6b350792&hm=d460a95019d652250b1c8616b3a897457638eabf304baecbd216caac5ba4c9ce&",
+      "image": "https://cdn.discordapp.com/attachments/1131717376686182480/1561371013919543326/image.png?ex=6b3701d2&is=6b35b052&hm=753511c35a5a0caba4a4b207e380317de0855e3379895b7403726d1d944f9f4d&",
       "url": "https://discord.com/channels/1131652571191320637/1131717376686182480/1561371014330581002",
       "category": "Patch notes"
     }
@@ -107,7 +107,7 @@
       "title": "Update",
       "excerpt": "",
       "date": "2026-10-19",
-      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1561727239081558177/image.png?ex=6b365355&is=6b3501d5&hm=5f2434161a8952f9c58f8cab194bb24dbc6d1db6c20d045e3942522678dad134&",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1561727239081558177/image.png?ex=6b36fc15&is=6b35aa95&hm=4d1ee78d4bccd8ff28caf2e85e04fd8c730188e114ac4f940a3a5d049ac8bb83&",
       "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1561727239379357808",
       "author": "solitude"
     },
@@ -179,7 +179,7 @@
       "title": "GFWL? who needs that",
       "excerpt": "GFWL? who needs that",
       "date": "2026-10-11",
-      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1558795133825318974/image.png?ex=6b363498&is=6b34e318&hm=19e8082d824ecc818f48c9a45fa943ab623a805d3ba73b7aa3666a847012f05a&",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1558795133825318974/image.png?ex=6b36dd58&is=6b358bd8&hm=85f18919ffbb06063a4865a169091e12e73368f09809f1f852441ef1e1d3cd8c&",
       "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1558795134227849306",
       "author": "solitude"
     },
@@ -188,7 +188,7 @@
       "title": "haha",
       "excerpt": "haha",
       "date": "2026-10-09",
-      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1558260606211981484/image.png?ex=6b363d07&is=6b34eb87&hm=74f87128c67264a02b7037c6a411e5b44de0acf4f2a3ac2fe07ccacbb5b8ec9b&",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1558260606211981484/image.png?ex=6b36e5c7&is=6b359447&hm=bcd84c880b72bb2cbe13ee6d4c7bc7b0a31243aa1d85a0d5dd1ba8c34aaeab8b&",
       "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1558260606556180480",
       "author": "solitude"
     }
