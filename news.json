@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T10:31:27Z",
+  "updated": "2026-12-31T18:13:49Z",
   "announcements": [
     {
       "id": "1587779559120445533",
@@ -87,7 +87,7 @@
       "title": "I’ve been working on a dedicated launcher for Project: Consolation. It’s still a WIP, but here’s what’s included:",
       "excerpt": "- Steam matchmaking & P2P launch support, with System Link as the non-Steam fallback. - Game-folder selection, required-file checks and multiplayer compatibility validation. - Installed client version/debug status and t…",
       "date": "2026-10-18",
-      "image": "https://cdn.discordapp.com/attachments/1131717376686182480/1561371013919543326/image.png?ex=6b3701d2&is=6b35b052&hm=753511c35a5a0caba4a4b207e380317de0855e3379895b7403726d1d944f9f4d&",
+      "image": "https://cdn.discordapp.com/attachments/1131717376686182480/1561371013919543326/image.png?ex=6b37aa92&is=6b365912&hm=ef7b03fbbaee3fe74a98589bc04c56bd9b10ddf80b92a6db989d16c0be9ff146&",
       "url": "https://discord.com/channels/1131652571191320637/1131717376686182480/1561371014330581002",
       "category": "Patch notes"
     }
@@ -98,7 +98,7 @@
       "title": "+ console HUD",
       "excerpt": "+ console HUD",
       "date": "2026-12-28",
-      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1587128180282753238/image.png?ex=6b371b8d&is=6b35ca0d&hm=88b8b2da76469246c6335dcc10049d93884d9b0f6b6342ea7a125d7247959b40&",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1587128180282753238/image.png?ex=6b37c44d&is=6b3672cd&hm=e0e5ae7b2094c3cc35fe9c68264de6b3650a767137e4d613fe355643ef4e3e5a&",
       "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1587128180563513514",
       "author": "solitude"
     },
@@ -107,7 +107,7 @@
       "title": "Update",
       "excerpt": "",
       "date": "2026-10-19",
-      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1561727239081558177/image.png?ex=6b36fc15&is=6b35aa95&hm=4d1ee78d4bccd8ff28caf2e85e04fd8c730188e114ac4f940a3a5d049ac8bb83&",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1561727239081558177/image.png?ex=6b37a4d5&is=6b365355&hm=503370bd8becc57aa28a18ee1d36d9e03056506dce0f82cca78bf2d3634e0f57&",
       "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1561727239379357808",
       "author": "solitude"
     },
@@ -116,7 +116,7 @@
       "title": "Update",
       "excerpt": "",
       "date": "2026-10-18",
-      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1561423694201495592/image.png?ex=6b3732e2&is=6b35e162&hm=a974abb6f3eaf69697a956a5affcbb7b7812da5604809aa0d138c207297b5211&",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1561423694201495592/image.png?ex=6b37dba2&is=6b368a22&hm=a2f214881af23d9ffc2e77d10b4c51531ff5d48514aa18e76dffcfc70d59cb3c&",
       "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1561423694268596279",
       "author": "solitude"
     },
@@ -125,7 +125,7 @@
       "title": "new menu style :D",
       "excerpt": "*can be disabled via ``ui_menuWineTint 0`` if you wish to*|",
       "date": "2026-10-18",
-      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1561423617542201404/image.png?ex=6b3732d0&is=6b35e150&hm=38b8094249faabbb2d4814551f020fe697f7d532bdb0532eb9c3c96b661c4947&",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1561423617542201404/image.png?ex=6b37db90&is=6b368a10&hm=683ee8c1def5888a9f01776a2d7d1a6dd94772b974605f87d78b18e8ba05c158&",
       "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1561423617676411033",
       "author": "solitude"
     },
@@ -152,7 +152,7 @@
       "title": "I've chosen to move the fov, and fps settings into \"gameplay\", this is to clean up the UI a little while still retaining",
       "excerpt": "I've chosen to move the fov, and fps settings into \"gameplay\", this is to clean up the UI a little while still retaining usability, but also to allow the player to have these options easily available during active gamep…",
       "date": "2026-10-11",
-      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1558895909566160987/image.png?ex=6b373b33&is=6b35e9b3&hm=0680f41ab16db06b4cc1e42a2e7c7bbd8c9c2382f9af742a608667ef09f48b5b&",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1558895909566160987/image.png?ex=6b37e3f3&is=6b369273&hm=96c130b84f9fd3eafe06a946a1eb4f9f44f9d28ae0f7c15c27cad3e06c763ff4&",
       "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1558895909910356020",
       "author": "solitude"
     },
@@ -179,7 +179,7 @@
       "title": "GFWL? who needs that",
       "excerpt": "GFWL? who needs that",
       "date": "2026-10-11",
-      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1558795133825318974/image.png?ex=6b36dd58&is=6b358bd8&hm=85f18919ffbb06063a4865a169091e12e73368f09809f1f852441ef1e1d3cd8c&",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1558795133825318974/image.png?ex=6b378618&is=6b363498&hm=d8af93356f2d3759964b15de378124c5c5157f4a6120e98f2cd79006a82f8980&",
       "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1558795134227849306",
       "author": "solitude"
     },
@@ -188,7 +188,7 @@
       "title": "haha",
       "excerpt": "haha",
       "date": "2026-10-09",
-      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1558260606211981484/image.png?ex=6b36e5c7&is=6b359447&hm=bcd84c880b72bb2cbe13ee6d4c7bc7b0a31243aa1d85a0d5dd1ba8c34aaeab8b&",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1558260606211981484/image.png?ex=6b378e87&is=6b363d07&hm=d95d118ae1b5996e00c206de15794980043bbd4d948a91f06a41d4f096bb1d23&",
       "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1558260606556180480",
       "author": "solitude"
     }
