@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T23:40:41Z",
+  "updated": "2027-01-01T04:03:22Z",
   "announcements": [
     {
       "id": "1587779559120445533",
@@ -87,7 +87,7 @@
       "title": "I’ve been working on a dedicated launcher for Project: Consolation. It’s still a WIP, but here’s what’s included:",
       "excerpt": "- Steam matchmaking & P2P launch support, with System Link as the non-Steam fallback. - Game-folder selection, required-file checks and multiplayer compatibility validation. - Installed client version/debug status and t…",
       "date": "2026-10-18",
-      "image": "https://cdn.discordapp.com/attachments/1131717376686182480/1561371013919543326/image.png?ex=6b37aa92&is=6b365912&hm=ef7b03fbbaee3fe74a98589bc04c56bd9b10ddf80b92a6db989d16c0be9ff146&",
+      "image": "https://cdn.discordapp.com/attachments/1131717376686182480/1561371013919543326/image.png?ex=6b385352&is=6b3701d2&hm=3f2c319d0c2066ab43c2f04d4fef5e91b370327fa967bdb256bdc60ccb527ead&",
       "url": "https://discord.com/channels/1131652571191320637/1131717376686182480/1561371014330581002",
       "category": "Patch notes"
     }
@@ -98,7 +98,7 @@
       "title": "+ console HUD",
       "excerpt": "+ console HUD",
       "date": "2026-12-28",
-      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1587128180282753238/image.png?ex=6b37c44d&is=6b3672cd&hm=e0e5ae7b2094c3cc35fe9c68264de6b3650a767137e4d613fe355643ef4e3e5a&",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1587128180282753238/image.png?ex=6b386d0d&is=6b371b8d&hm=cebfa38342baf4baa92896f64b5cdcb080ae3ad65cfa3bf5f6cc013bf357d1f2&",
       "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1587128180563513514",
       "author": "solitude"
     },
@@ -107,7 +107,7 @@
       "title": "Update",
       "excerpt": "",
       "date": "2026-10-19",
-      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1561727239081558177/image.png?ex=6b37a4d5&is=6b365355&hm=503370bd8becc57aa28a18ee1d36d9e03056506dce0f82cca78bf2d3634e0f57&",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1561727239081558177/image.png?ex=6b384d95&is=6b36fc15&hm=7e4456130c15d2c4886d412180b76758aedbee3e8c44f10ea93b7687bc4902fb&",
       "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1561727239379357808",
       "author": "solitude"
     },
