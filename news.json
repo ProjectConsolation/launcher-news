@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T01:42:56Z",
+  "updated": "2027-01-02T08:32:51Z",
   "announcements": [
     {
       "id": "1587779559120445533",
@@ -98,7 +98,7 @@
       "title": "+ console HUD",
       "excerpt": "+ console HUD",
       "date": "2026-12-28",
-      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1587128180282753238/image.png?ex=6b3915cd&is=6b37c44d&hm=bd9d76c1a94ed7cfb43eb72a79d5ee2a2edcba5e120de0c68d98731d0a6442bc&",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1587128180282753238/image.png?ex=6b39be8d&is=6b386d0d&hm=2e1f5d8abda0f9551ed551ad8f548605c3b4f1ac6c5ab29013cd330efa8e1d93&",
       "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1587128180563513514",
       "author": "solitude"
     },
@@ -116,7 +116,7 @@
       "title": "Update",
       "excerpt": "",
       "date": "2026-10-18",
-      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1561423694201495592/image.png?ex=6b392d22&is=6b37dba2&hm=c1cfd51e471821aa803ea5dcc1f13ae263ddc7378ea1f99ec0be17644faf4ed0&",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1561423694201495592/image.png?ex=6b39d5e2&is=6b388462&hm=e687ecfd4745f285e06924d90743ee91fac120083301fe55c1d81bfa0272afa5&",
       "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1561423694268596279",
       "author": "solitude"
     },
@@ -125,7 +125,7 @@
       "title": "new menu style :D",
       "excerpt": "*can be disabled via ``ui_menuWineTint 0`` if you wish to*|",
       "date": "2026-10-18",
-      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1561423617542201404/image.png?ex=6b392d10&is=6b37db90&hm=ed335c0b59a81e1433a20c241f2117088e3b67990a8baa43123d63033eda141b&",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1561423617542201404/image.png?ex=6b39d5d0&is=6b388450&hm=6e6b6b972d7003a5738a93f6f0b8d53cf603af9c431dfbf01288606abd8ccf51&",
       "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1561423617676411033",
       "author": "solitude"
     },
@@ -152,7 +152,7 @@
       "title": "I've chosen to move the fov, and fps settings into \"gameplay\", this is to clean up the UI a little while still retaining",
       "excerpt": "I've chosen to move the fov, and fps settings into \"gameplay\", this is to clean up the UI a little while still retaining usability, but also to allow the player to have these options easily available during active gamep…",
       "date": "2026-10-11",
-      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1558895909566160987/image.png?ex=6b393573&is=6b37e3f3&hm=73a4ff47cf2a3983ee6b71639230eecfe57cfdeb8a15efbb2867844a46eda6a5&",
+      "image": "https://cdn.discordapp.com/attachments/1131673156340428850/1558895909566160987/image.png?ex=6b39de33&is=6b388cb3&hm=71b19225f238e868a92aa7bb9ff178ae6d5a415670329957658eb24eb6249244&",
       "url": "https://discord.com/channels/1131652571191320637/1131673156340428850/1558895909910356020",
       "author": "solitude"
     },
